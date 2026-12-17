@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+runs/
+.pytest_cache/
+control_commands.jsonl
+*.png
+*.jpg
+*.jpeg
+*.log
+.DS_Store
