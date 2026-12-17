@@ -1,5 +1,7 @@
 # Hotel Operations Agent
 
+By **Hardeep Dilip Shetty**
+
 An automated operations agent for running a 20-room hotel over the Azzurro Hotels REST API (`hotel-run`), paired with a live operator CLI (`hotel-ctl`) for handling unexpected mid-day events without restarting.
 
 In the 30-minute final run, this system scored **97 / 100**:
